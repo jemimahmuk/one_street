@@ -1,0 +1,18 @@
+  html, body { height: 100%; margin: 0; overflow: hidden; touch-action: none; }
+  body {
+    background: radial-gradient(ellipse at 50% 30%, #f3dcb8 0%, #d9b68a 70%, #b8926a 100%);
+    user-select: none; -webkit-user-select: none;
+    transition: background 2s;
+  }
+  body[data-night] {
+    background: radial-gradient(ellipse at 50% 30%, #2a2540 0%, #161328 70%, #0c0a18 100%);
+  }
+  canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+  #hint {
+    position: fixed; left: 0; right: 0; bottom: 2vh; margin: 0;
+    text-align: center; padding: 0 6vw; pointer-events: none;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+    font-size: clamp(.85rem, 1.7vw, 1.05rem); color: #3b2a1a;
+  }
+  body[data-night] #hint { color: #e8e2ff; }
+  @media (prefers-reduced-motion: reduce) { body { transition: none; } }
